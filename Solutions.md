@@ -3,16 +3,16 @@
 |-|-|-|
 |<img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/sujets/001.png" height="210" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/001.png" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/001_cd.png" />|
 
-## Le chiffre 4
+## Une clef
 |a|b|c|
 |-|-|-|
-|<img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/sujets/001.png" height="210" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/001.png" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/001_cd.png" />|
+|<img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/sujets/002.png" height="210" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/002.png" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/002_cd.png" />|
 
-## Le chiffre 4
+## Solutions
 |a|a|b|c|
 |-|-|-|-|
 |Le chiffre 4|<img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/sujets/001.png" height="210" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/001.png" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/001_cd.png" />|
-|Le chiffre 4|<img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/sujets/001.png" height="210" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/001.png" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/001_cd.png" />|
+|Une clef|<img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/sujets/002.png" height="210" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/002.png" /> | <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/002_cd.png" />|
 
 
 https://github.com/DegrangeM/pyxel-art/blob/9ac0ded9fe90ffc73188003af56e2eb3cf95a58b/exercices/001.py#L3-L24
