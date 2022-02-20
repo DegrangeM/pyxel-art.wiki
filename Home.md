@@ -1,1 +1,1 @@
-[Solutions des exercices de base](https://github.com/DegrangeM/pyxel-art/wiki/Solutions-des-exercices-de-base)
+[Solutions aux exercices de base](https://github.com/DegrangeM/pyxel-art/wiki/Solutions-aux-exercices-de-base)
