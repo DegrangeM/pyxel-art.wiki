@@ -1,1 +1,2 @@
-Solutions
+## Le chiffre 4
+<img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/001.png" /> <img src="https://raw.githubusercontent.com/DegrangeM/pyxel-art/master/exercices/corrections/001_c.png" />
